@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Primary theme colors */
+  --color-primary-light: #6ec1e4;
+  --color-primary: #3498db;
+  --color-primary-dark: #2c80b4;
+  --color-secondary-dark: #34495e;
+  --color-secondary: #556987;
+
+  /* Button styles */
+  --button-bg: var(--color-primary);
+  --button-bg-hover: var(--color-primary-dark);
+  --button-text: white;
+
+  /* You can add more for secondary buttons if needed */
+  --button-secondary-bg: white;
+  --button-secondary-bg-hover: #f1f1f1;
+  --button-secondary-text: var(--color-primary-dark);
+
+  /* Surface & text tokens */
+  --surface: #ffffff;
+  --surface-elevated: #f8fafc; /* slate-50 */
+  --text-primary: #0f172a; /* slate-900 */
+  --text-secondary: #475569; /* slate-600 */
+  --border: #e2e8f0; /* slate-200 */
+}
+
+/* Dark theme overrides */
+:root[data-theme='dark'] {
+  --color-primary-light: #7dd3fc; /* sky-300 */
+  --color-primary: #60a5fa; /* blue-400 */
+  --color-primary-dark: #3b82f6; /* blue-500 */
+  --color-secondary-dark: #0b1220; /* deep slate */
+  --color-secondary: #9ca3af; /* gray-400 */
+
+  --button-bg: var(--color-primary);
+  --button-bg-hover: var(--color-primary-dark);
+  --button-text: #0b1220;
+
+  --button-secondary-bg: #0f172a;
+  --button-secondary-bg-hover: #111827;
+  --button-secondary-text: #e5e7eb;
+
+  --surface: #0b1220; /* near-black */
+  --surface-elevated: #111827; /* gray-900 */
+  --text-primary: #e5e7eb; /* gray-200 */
+  --text-secondary: #9ca3af; /* gray-400 */
+  --border: #1f2937; /* gray-800 */
+}
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fade-in 1s ease forwards;
+}
+
+.delay-200 { animation-delay: 0.2s; }
+.delay-300 { animation-delay: 0.3s; }
+.delay-400 { animation-delay: 0.4s; }
+
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
